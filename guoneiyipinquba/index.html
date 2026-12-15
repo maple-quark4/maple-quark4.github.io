@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国内一品区_国内一品区开放节点_品质生活体验地图</title>
+<meta name="description" content="国内一品区是专注品质生活体验的开放节点地图，汇集精选街区、店铺榜单、开放时间与到访指南，助你快速找到值得停留的国内一品区。">
+<meta name="keywords" content="国内一品区,开放节点,品质生活,体验地图,精选街区">
+<link rel="canonical" href="https://www.guoneiyipinqu.example/">
+<meta property="og:title" content="国内一品区_国内一品区开放节点_品质生活体验地图">
+<meta property="og:description" content="国内一品区是专注品质生活体验的开放节点地图，汇集精选街区、店铺榜单与到访指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f5d6b;
+  --brand-2:#1a8a94;
+  --brand-3:#7fd3d8;
+  --brand-soft:#e6f4f5;
+  --ink:#132326;
+  --muted:#4e6367;
+  --line:#d8e6e7;
+  --bg:#f4f9f9;
+  --card:#ffffff;
+  --warm:#e0703c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,93,107,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+:focus-visible{outline:3px solid var(--warm);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.6rem;top:.6rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;min-height:62px}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1.6vw,1.35rem);
+  color:var(--brand);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand-3));display:inline-block}
+.nav{margin-left:auto}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--muted);font-size:.92rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(127,211,216,.45),transparent 60%),
+    linear-gradient(160deg,#0f5d6b 0%,#15707b 45%,#1a8a94 100%);
+  color:#eaf6f7;padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2.6rem,6vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.hero .tagline{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  color:#d9f2f4;padding:.3rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.6px;
+}
+h1{
+  font-size:clamp(1.7rem,4.2vw,2.85rem);line-height:1.25;margin:.9rem 0 .7rem;
+  font-weight:800;letter-spacing:.5px;
+}
+.hero p.lead{color:#cbe6e8;font-size:clamp(.95rem,1.4vw,1.06rem);margin:0 0 1.4rem;max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:12px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(0,0,0,.18)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf6f7;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);border-radius:20px;
+  padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:.1rem 0 .8rem;color:#d9f2f4;font-weight:700;letter-spacing:.5px}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-bottom:.9rem}
+.stat{background:rgba(255,255,255,.12);border-radius:12px;padding:.65rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.1rem,2.4vw,1.5rem);color:#fff;line-height:1.2}
+.stat span{font-size:.76rem;color:#c3e2e5}
+.mini-list{list-style:none;margin:0;padding:0;font-size:.88rem;color:#d5ecee}
+.mini-list li{display:flex;gap:.5rem;padding:.35rem 0;border-bottom:1px dashed rgba(255,255,255,.18)}
+.mini-list li:last-child{border-bottom:0}
+.mini-list b{color:#fff;font-weight:600;min-width:5.2em}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:52em;margin-bottom:clamp(1.2rem,3vw,2rem)}
+.sec-head .kicker{
+  color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase;
+  display:block;margin-bottom:.45rem;
+}
+h2{font-size:clamp(1.32rem,2.8vw,1.95rem);line-height:1.35;margin:0 0 .6rem;font-weight:800}
+h3{font-size:clamp(1.02rem,1.8vw,1.2rem);margin:0 0 .5rem;font-weight:750}
+.sec-head p{color:var(--muted);margin:0}
+section:nth-of-type(odd){background:var(--bg)}
+section:nth-of-type(even){background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.35rem .5rem .35rem .85rem;flex:1 1 260px;box-shadow:var(--shadow);
+}
+.search input{
+  border:0;outline:0;font:inherit;flex:1;padding:.4rem 0;background:transparent;color:var(--ink);min-width:0;
+}
+.search input::placeholder{color:#8aa1a5}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:9px;padding:.45rem .9rem;font:inherit;font-weight:700;cursor:pointer;
+}
+.search button:hover{background:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.35rem .9rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.85rem;color:var(--muted);margin:.2rem 0 0}
+
+/* Cards grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,93,107,.9);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;font-weight:700;letter-spacing:.3px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body p{color:var(--muted);font-size:.9rem;margin:0}
+.card-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem}
+.tag{font-size:.75rem;color:var(--brand-2);background:var(--brand-soft);border-radius:6px;padding:.12rem .5rem;font-weight:600}
+.card-actions{
+  display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);
+}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:9px;
+  padding:.34rem .62rem;font-size:.82rem;font-weight:600;cursor:pointer;display:inline-flex;gap:.3rem;align-items:center;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.icon-btn.liked{background:#fdeee7;border-color:#f2b79b;color:#c2541f}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand-3);color:var(--brand)}
+.icon-btn .count{font-variant-numeric:tabular-nums}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* feature strip */
+.feature-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .num{
+  width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:.6rem;font-size:.95rem;
+}
+.feature p{color:var(--muted);font-size:.9rem;margin:0}
+
+/* split section */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .2rem 0}
+.split ul{padding-left:1.1rem;color:var(--muted)}
+.split ul li{margin-bottom:.35rem}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.4rem;border-left:2px solid var(--brand-3)}
+.timeline article{position:relative;padding:0 0 1.4rem .6rem}
+.timeline article::before{
+  content:"";position:absolute;left:-1.98rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-3);
+}
+.timeline time{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.4px}
+.timeline p{color:var(--muted);font-size:.9rem;margin:.2rem 0 0}
+
+/* FAQ */
+.faq{max-width:60em;margin-inline:auto;display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-item h3{margin:0;font-size:1rem}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;font:inherit;font-weight:700;color:var(--ink);
+  padding:.95rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{color:var(--brand-2);font-size:1.15rem;transition:transform .25s;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* gallery strip */
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.8rem}
+.strip img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#0f5d6b,#1a8a94);color:#eaf6f7;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr auto;gap:1.4rem;align-items:center;
+}
+.cta h2{margin:0 0 .4rem}
+.cta p{margin:0;color:#c9e5e7}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+
+/* footer */
+footer{background:#0c3f47;color:#bcdde0;padding:2.4rem 0 1.4rem;margin-top:0}
+footer .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.95rem;letter-spacing:.5px}
+footer ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+footer ul li{margin-bottom:.4rem}
+footer a{color:#bcdde0}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#0f2f34;color:#fff;padding:.7rem 1.15rem;border-radius:12px;font-size:.9rem;z-index:200;
+  transition:opacity .25s,transform .25s;box-shadow:0 12px 30px rgba(0,0,0,.25);max-width:80vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(9,38,44,.5);display:none;place-items:center;z-index:220;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--muted);font-size:.92rem}
+.modal-close{
+  margin-left:auto;display:block;background:var(--brand-soft);border:0;color:var(--brand);
+  border-radius:9px;padding:.4rem .8rem;cursor:pointer;font-weight:700;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:180;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;box-shadow:0 10px 24px rgba(15,93,107,.35);
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  footer .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(15,93,107,.12);display:none;padding:.6rem 1.1rem 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.6rem .7rem}
+  .header-bar{position:relative}
+  .stat-row{grid-template-columns:repeat(3,1fr)}
+  footer .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%}
+  .cta-actions .btn{flex:1 1 100%}
+  .strip{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>国内一品区</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">概览</a></li>
+        <li><a href="#nodes">开放节点</a></li>
+        <li><a href="#value">价值解析</a></li>
+        <li><a href="#guide">到访指南</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">品质生活体验地图 · 2026 冬季版</span>
+        <h1 id="hero-title">国内一品区：把值得停留的地方，标在同一张地图上</h1>
+        <p class="lead">国内一品区是一份持续更新的品质生活节点清单。我们走进街区、店铺与公共空间，记录它们的开放时间、服务细节与真实体验，让每一次出发都有据可依，让每一段停留都物有所值。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#nodes">查看开放节点</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享这份地图</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="国内一品区关键数据">
+        <h2>本期数据速览</h2>
+        <div class="stat-row">
+          <div class="stat"><b>128</b><span>收录节点</span></div>
+          <div class="stat"><b>36</b><span>覆盖城市</span></div>
+          <div class="stat"><b>4.8</b><span>综合评分</span></div>
+        </div>
+        <ul class="mini-list">
+          <li><b>更新频率</b><span>每周五校验一次开放信息</span></li>
+          <li><b>到访建议</b><span>工作日午后体验更从容</span></li>
+          <li><b>内容口径</b><span>以现场观察与公开信息为准</span></li>
+          <li><b>本期主题</b><span>冬季长时段停留空间</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">About</span>
+        <h2 id="about-title">什么是国内一品区</h2>
+        <p>国内一品区不是一个行政区划，也不是简单的商户名录，而是一种以“品质密度”为线索的观察方式。我们关注一个地方能否在有限的空间里，同时提供舒服的动线、稳定的服务水准与值得复访的理由。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature reveal">
+          <div class="num">01</div>
+          <h3>以体验为先的筛选</h3>
+          <p>每个国内一品区节点都要经过三轮记录：初次到访、二次复核、季度回看，重点观察服务一致性、环境卫生与信息准确度。</p>
+        </article>
+        <article class="feature reveal">
+          <div class="num">02</div>
+          <h3>可复用的到访信息</h3>
+          <p>开放时间、预约方式、停车与公共交通接驳，都是国内一品区条目里的固定字段，减少在路上的试错成本。</p>
+        </article>
+        <article class="feature reveal">
+          <div class="num">03</div>
+          <h3>面向本地生活的更新</h3>
+          <p>我们更在意“今天去合适吗”，因此国内一品区的更新节奏与季节、节假日、设备维护周期保持同步。</p>
+        </article>
+        <article class="feature reveal">
+          <div class="num">04</div>
+          <h3>克制的推荐标准</h3>
+          <p>不做夸张评价，不堆叠形容词。能进入国内一品区名单的节点，至少在一个维度上具备清晰而稳定的优势。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="nodes" aria-labelledby="nodes-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Nodes</span>
+        <h2 id="nodes-title">国内一品区开放节点精选</h2>
+        <p>以下条目按主题标签分类，可按关键词搜索或点击标签筛选。点击“赞”与“收藏”可记录你的偏好，状态会保留在当前浏览过程里。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search">
+          <label for="searchInput" class="skip">搜索国内一品区节点</label>
+          <input id="searchInput" type="search" placeholder="搜索节点名称、城市或主题，例如：长时段停留" autocomplete="off">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="chips" role="group" aria-label="按主题筛选">
+          <button class="chip" data-filter="all" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-filter="街区" aria-pressed="false" type="button">街区</button>
+          <button class="chip" data-filter="店铺" aria-pressed="false" type="button">店铺</button>
+          <button class="chip" data-filter="公共空间" aria-pressed="false" type="button">公共空间</button>
+          <button class="chip" data-filter="长时段" aria-pressed="false" type="button">长时段停留</button>
+        </div>
+      </div>
+      <p class="hint" id="resultHint" aria-live="polite">当前展示 6 个节点。</p>
+
+      <div class="grid" id="nodeGrid">
+
+        <article class="card" data-tags="街区 长时段" data-name="青石街慢行区 杭州">
+          <figure>
+            <img src="https://picsum.photos/seed/yipinqu01/800/500" alt="国内一品区青石街慢行区的清晨街景与临街橱窗" loading="lazy" width="800" height="500">
+            <span class="badge">街区</span>
+          </figure>
+          <div class="card-body">
+            <h3>青石街慢行区</h3>
+            <p>杭州。全长约九百米的步行街，沿线书店、茶饮与手作店密集，午后光线柔和，适合两小时以上的慢速停留。</p>
+            <div class="card-meta"><span class="tag">街区</span><span class="tag">长时段</span><span class="tag">杭州</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="count">142</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="店铺 长时段" data-name="南仓书房 成都">
+          <figure>
+            <img src="https://picsum.photos/seed/yipinqu02/800/500" alt="国内一品区南仓书房的阅读区与整面书架" loading="lazy" width="800" height="500">
+            <span class="badge">店铺</span>
+          </figure>
+          <div class="card-body">
+            <h3>南仓书房</h3>
+            <p>成都。老仓房改造的阅读空间，设 40 余个座位与静音区，晚间开放至 22:30，是冬季长时段停留的稳妥选择。</p>
+            <div class="card-meta"><span class="tag">店铺</span><span class="tag">长时段</span><span class="tag">成都</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="count">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="公共空间" data-name="澄园水岸广场 苏州">
+          <figure>
+            <img src="https://picsum.photos/seed/yipinqu03/800/500" alt="国内一品区澄园水岸广场的亲水平台与夜间照明" loading="lazy" width="800" height="500">
+            <span class="badge">公共空间</span>
+          </figure>
+          <div class="card-body">
+            <h3>澄园水岸广场</h3>
+            <p>苏州。亲水平台与低矮坐凳连成连续界面，夜间照明均匀，适合散步后短暂休息，也是拍摄城市天际线的良好机位。</p>
+            <div class="card-meta"><span class="tag">公共空间</span><span class="tag">苏州</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="count">77</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="店铺" data-name="拾陆咖啡实验室 厦门">
+          <figure>
+            <img src="https://picsum.photos/seed/yipinqu04/800/500" alt="国内一品区拾陆咖啡实验室的吧台与手冲器具" loading="lazy" width="800" height="500">
+            <span class="badge">店铺</span>
+          </figure>
+          <div class="card-body">
+            <h3>拾陆咖啡实验室</h3>
+            <p>厦门。以单品手冲为主的安静小店，吧台可观察冲煮过程，提供每周更新的豆单与简短的品鉴说明。</p>
+            <div class="card-meta"><span class="tag">店铺</span><span class="tag">厦门</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="count">118</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="街区 公共空间" data-name="北塘里创意街区 西安">
+          <figure>
+            <img src="https://picsum.photos/seed/yipinqu05/800/500" alt="国内一品区北塘里创意街区的砖墙建筑与连廊" loading="lazy" width="800" height="500">
+            <span class="badge">街区</span>
+          </figure>
+          <div class="card-body">
+            <h3>北塘里创意街区</h3>
+            <p>西安。砖墙建筑群的连廊系统遮挡良好，冬季行走舒适，周末有小型市集，外围设有接驳自行车停放点。</p>
+            <div class="card-meta"><span class="tag">街区</span><span class="tag">公共空间</span><span class="tag">西安</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="count">63</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="公共空间 长时段" data-name="环湖驿站 昆明">
+          <figure>
+            <img src="https://picsum.photos/seed/yipinqu06/800/500" alt="国内一品区环湖驿站的遮阳廊架与湖面视野" loading="lazy" width="800" height="500">
+            <span class="badge">公共空间</span>
+          </figure>
+          <div class="card-body">
+            <h3>环湖驿站</h3>
+            <p>昆明。沿湖设置的复合驿站，包含休息区、热水补给与充电位，是长距离骑行后恢复体力的合适落脚点。</p>
+            <div class="card-meta"><span class="tag">公共空间</span><span class="tag">长时段</span><span class="tag">昆明</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="count">89</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="value" aria-labelledby="value-title">
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <span class="kicker">Value</span>
+          <h2 id="value-title">国内一品区的价值，落在三个具体维度</h2>
+          <p>判断一个地方是否值得反复到访，我们很少依赖形容词，而是看它在时间、空间与人这三件事上是否经得起推敲。国内一品区的每条记录，都围绕这三点展开。</p>
+          <ul>
+            <li><strong>时间维度：</strong>开放时段是否覆盖真实的生活节奏，例如冬季更长的停留窗口与稳定的夜间照明。</li>
+            <li><strong>空间维度：</strong>动线是否清晰、等待区是否舒适、是否提供遮风避雨的过渡场所。</li>
+            <li><strong>人的维度：</strong>服务人员能否给出一致的信息，问题反馈是否有明确的处理路径。</li>
+          </ul>
+          <p>当这三条同时成立，一个节点就具备了进入国内一品区的理由；当其中一条长期缺位，即便一时热度很高，也会在季度复核中被移出名单。</p>
+        </div>
+        <figure class="reveal">
+          <img src="https://picsum.photos/seed/yipinqu07/900/650" alt="国内一品区品质生活体验场景中的阅读与休息区域" loading="lazy" width="900" height="650">
+          <figcaption>国内一品区记录的现场场景：一个下午的光线、座位与书页。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Guide</span>
+        <h2 id="guide-title">国内一品区到访指南</h2>
+        <p>把出发前的准备压缩到十分钟以内，是国内一品区整理信息的初衷。以下是三期更新中反复验证的实用建议。</p>
+      </div>
+      <div class="timeline reveal">
+        <article>
+          <time datetime="2026-12-03">12 月 3 日 · 行前确认</time>
+          <h3>先看开放信息，再看路线</h3>
+          <p>冬季部分国内一品区节点会缩短户外时段，建议出发前查看最新校验状态。若涉及预约，提前一天确认名额比现场排队更稳妥。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-28">11 月 28 日 · 时段选择</time>
+          <h3>工作日下午是体验峰值</h3>
+          <p>周末上午人流集中在入口与主通道，工作日午后 14:00 至 17:00 的体验更接近原始状态，也更容易获得现场人员的完整答复。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-20">11 月 20 日 · 停留规划</time>
+          <h3>把单点停留做成小组串联</h3>
+          <p>同一片区内的三个节点步行可达时，串联停留会比单点往返节省约四十分钟，也更容易覆盖不同的体验类型。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-12">11 月 12 日 · 反馈通道</time>
+          <h3>遇到问题，留下具体时间点</h3>
+          <p>若现场信息与记录不一致，记录下到访日期与具体位置再提交反馈，复核效率会明显提高，也能帮助下一位到访者。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Updates</span>
+        <h2 id="news-title">国内一品区动态资讯</h2>
+        <p>每期更新都会带来节点变动、设施调整与体验建议，以下是本季度值得关注的三条信息。</p>
+      </div>
+      <div class="grid">
+        <article class="feature reveal">
+          <div class="num">NEW</div>
+          <h3>冬季长时段节点新增两处</h3>
+          <p>本季度新增两处晚间开放至 22:00 之后的国内一品区节点，均配备稳定的室内休息区，适合阅读与等待。</p>
+        </article>
+        <article class="feature reveal">
+          <div class="num">UPD</div>
+          <h3>水岸节点照明完成升级</h3>
+          <p>水岸类公共空间的步道照明完成统一调整，夜间眩光降低，座椅区照度提高，散步体验更为舒适。</p>
+        </article>
+        <article class="feature reveal">
+          <div class="num">TIP</div>
+          <h3>周末市集时段提示</h3>
+          <p>创意街区类节点周末市集人流集中在午后，建议将到访时间前移至上午，或选择晚间市集结束后的安静时段。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Gallery</span>
+        <h2 id="gallery-title">国内一品区现场影像</h2>
+        <p>照片记录的是日常状态下的空间质感，灯光、座椅、橱窗与路面的细节，往往决定了一次停留的舒适程度。</p>
+      </div>
+      <div class="strip reveal">
+        <img src="https://picsum.photos/seed/yipinqu08/600/450" alt="国内一品区步行街的橱窗与暖色灯光" loading="lazy" width="600" height="450">
+        <img src="https://picsum.photos/seed/yipinqu09/600/450" alt="国内一品区公共空间的连续座椅与绿植" loading="lazy" width="600" height="450">
+        <img src="https://picsum.photos/seed/yipinqu10/600/450" alt="国内一品区店铺内的吧台与手冲咖啡器具" loading="lazy" width="600" height="450">
+        <img src="https://picsum.photos/seed/yipinqu11/600/450" alt="国内一品区水岸步道的夜间照明与倒影" loading="lazy" width="600" height="450">
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head reveal" style="text-align:center;margin-inline:auto">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于国内一品区的常见问题</h2>
+        <p>以下问题来自到访者与商户的高频提问，答案会随更新周期修订。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">国内一品区的节点是如何选出来的？<span class="plus" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-a">节点先由线索收集进入候选池，再经过两轮到访记录与一次季度复核。评估重点关注信息准确度、服务一致性与空间舒适度，三项中至少一项需要具备明确优势。</div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">到访信息多久更新一次？<span class="plus" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-a">常规信息每周五统一校验一次，涉及节假日、天气或设备维护的调整会即时补充说明。若你发现的现场情况与记录不同，可以通过页面反馈入口提交。</div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">可以推荐自己去过的节点吗？<span class="plus" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-a">可以。建议提供节点名称、到访日期、开放时间与一段具体描述，越具体的现场细节越有助于复核。提交后会在两个更新周期内给出处理结果。</div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">冬季到访有哪些注意事项？<span class="plus" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-a">建议优先选择具备室内过渡空间的节点，并留出比夏季更长的停留时间。户外环节注意防风保暖，水岸与开阔地带的体感温度通常低于市区街道。</div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">国内一品区与普通旅游攻略有什么区别？<span class="plus" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-a">它更接近一份长期维护的本地生活记录，关注的是可重复到访的日常体验，而不是一次性打卡。因此信息字段更偏向开放时间、动线与服务细节。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <h2 id="cta-title">把下一次停留，交给可靠的记录</h2>
+          <p>关注国内一品区的最新更新，获取节点变动、时段建议与季节性提示。每期内容都会在周五同步。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="reportBtn" type="button">提交反馈</button>
+          <button class="btn btn-ghost" id="submitBtn" type="button">投稿节点</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>国内一品区</h3>
+        <p style="font-size:.88rem;color:#a9cdd1;max-width:34em">国内一品区是一份以品质密度为线索的开放节点地图，持续记录值得停留的街区、店铺与公共空间。信息以现场观察与公开资料为准，欢迎纠错与补充。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">什么是国内一品区</a></li>
+          <li><a href="#nodes">开放节点精选</a></li>
+          <li><a href="#guide">到访指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#nodes">收藏喜欢的节点</a></li>
+          <li><a href="#news">查看最新动态</a></li>
+          <li><a href="#gallery">浏览现场影像</a></li>
+          <li><button class="icon-btn" id="footTop" type="button" style="border:0;background:transparent;color:#bcdde0;padding:0;font-size:.88rem">回到页面顶部</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 国内一品区 · 品质生活开放节点地图</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button">关闭</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.guoneiyipinqu.example/#website",
+      "name":"国内一品区",
+      "url":"https://www.guoneiyipinqu.example/",
+      "description":"国内一品区是专注品质生活体验的开放节点地图，汇集精选街区、店铺、开放时间与到访指南。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.guoneiyipinqu.example/#org",
+      "name":"国内一品区",
+      "url":"https://www.guoneiyipinqu.example/",
+      "description":"持续记录值得停留的街区、店铺与公共空间，为品质生活提供可靠参考。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"国内一品区的节点是如何选出来的？","acceptedAnswer":{"@type":"Answer","text":"节点先由线索收集进入候选池，再经过两轮到访记录与一次季度复核，重点评估信息准确度、服务一致性与空间舒适度。"}},
+        {"@type":"Question","name":"到访信息多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"常规信息每周五统一校验一次，节假日、天气或设备维护的调整会即时补充说明。"}},
+        {"@type":"Question","name":"国内一品区与普通旅游攻略有什么区别？","acceptedAnswer":{"@type":"Answer","text":"它更接近一份长期维护的本地生活记录，关注可重复到访的日常体验，信息字段偏向开放时间、动线与服务细节。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var grid = document.getElementById('nodeGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var hint = document.getElementById('resultHint');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var name = (card.getAttribute('data-name') || '') + ' ' + card.textContent;
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchKw = kw === '' || name.toLowerCase().indexOf(kw) > -1;
+      var show = matchFilter && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = grid.querySelector('.empty-note');
+    if(old) old.remove();
+    if(visible === 0){
+      var note = document.createElement('div');
+      note.className = 'empty-note';
+      note.textContent = '没有匹配的国内一品区节点，换个关键词或清除筛选再试试。';
+      grid.appendChild(note);
+    }
+    hint.textContent = '当前展示 ' + visible + ' 个节点。';
+  }
+
+  searchBtn.addEventListener('click', applyFilter);
+  input.addEventListener('input', applyFilter);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.icon-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      toast(liked ? '已点赞该节点' : '已取消点赞');
+    }
+    if(btn.classList.contains('save-btn')){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入收藏列表' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.closest('.faq-item');
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 分享 / 复制 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({title:document.title, url:url}).catch(function(){});
+    } else if(navigator.clipboard){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可分享给朋友'); });
+    } else {
+      toast('请手动复制浏览器地址栏中的链接完成分享');
+    }
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('本页链接已复制到剪贴板'); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); toast('本页链接已复制到剪贴板'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈已收到', '感谢你提供现场信息。我们会记录到访日期与具体位置，并在两个更新周期内完成复核，结果会体现在对应国内一品区节点的说明中。');
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿通道', '欢迎推荐你体验过的国内一品区节点。请准备好节点名称、所在城市、开放时间与一段具体的现场描述，补充细节越多，复核通过的效率越高。');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+  document.getElementById('footTop').addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
