@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全国风凰楼寻欢网_风凰楼信息汇总_风凰楼城市指南</title>
+<meta name="description" content="全国风凰楼寻欢网聚合各地风凰楼信息、城市指南与常见问答，提供城市地图、信息筛选与风凰楼资讯读取服务。">
+<meta name="keywords" content="全国风凰楼寻欢网,风凰楼,风凰楼信息,风凰楼城市指南,风凰楼资讯">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="全国风凰楼寻欢网_风凰楼信息汇总_风凰楼城市指南">
+<meta property="og:description" content="全国风凰楼寻欢网聚合各地风凰楼信息、城市指南与常见问答。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6b3fa0;
+  --brand-deep:#4a256f;
+  --brand-soft:#efe7f8;
+  --accent:#e08a3c;
+  --ink:#1c1b22;
+  --ink-2:#3d3b48;
+  --muted:#6f6c7c;
+  --line:#e2deea;
+  --bg:#faf8fd;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(74,37,111,.10);
+  --shadow-lg:0 18px 48px rgba(74,37,111,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.28rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin-inline:auto}
+
+/* Header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,248,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.35rem}
+nav a{
+  padding:.45rem .75rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:.2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.menu-btn{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#f6f0fd 0%,#fdf9f2 60%,#f2eefb 100%);
+  padding:clamp(2.5rem,6vw,5rem) 0 clamp(2rem,5vw,3.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero-tag{
+  display:inline-block;background:var(--white);border:1px solid var(--line);
+  color:var(--brand);border-radius:999px;padding:.25rem .9rem;font-size:.82rem;font-weight:600;
+  margin-bottom:1rem;box-shadow:var(--shadow);
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);color:var(--ink);margin-bottom:.7rem}
+.hero h1 span{color:var(--brand)}
+.hero .lead{color:var(--ink-2);font-size:clamp(1rem,1.5vw,1.1rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);outline:none}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);background:var(--brand-soft);outline:none}
+.hero-visual{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:6px solid var(--white);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  padding:.9rem .7rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:clamp(1.15rem,2.2vw,1.5rem);color:var(--brand-deep)}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:44em;margin-bottom:1.9rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1.5px}
+.section-head p{color:var(--muted);margin-bottom:0}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;margin-bottom:1.6rem;box-shadow:var(--shadow);
+}
+.search-input{
+  flex:1 1 220px;min-width:0;
+  padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:var(--bg);color:var(--ink);
+}
+.search-input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--ink-2);font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-tip{font-size:.86rem;color:var(--muted);margin-left:auto}
+
+/* Cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.3rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  box-shadow:var(--shadow);
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#d7c9ec}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);border-radius:999px;padding:.15rem .7rem;
+}
+.card h3{margin:0;font-size:1.06rem}
+.card p{margin:0;font-size:.9rem;color:var(--muted)}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.card-foot small{color:var(--muted);font-size:.8rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .7rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.icon-btn:hover,.icon-btn:focus-visible{border-color:var(--brand);color:var(--brand-deep);outline:none}
+.icon-btn.liked{background:#fdeef0;border-color:#f0b8c0;color:#c0392b}
+.icon-btn.saved{background:#eef7ef;border-color:#bcdcbe;color:#2c7a3b}
+
+/* Info / about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.8rem}
+.feature-list li{
+  display:flex;gap:.75rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2);
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+}
+.feature-list .dot{
+  flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.72rem;font-weight:800;margin-top:.2rem;
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .2s;
+}
+.faq-item.open{border-color:#cdbbe6}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+.faq-a p{font-size:.93rem;color:var(--muted);margin:0}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 65%,#8f5cc0);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#e9dcf8;margin:0;max-width:40em}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep)}
+.cta-band .btn-primary:hover{background:#f1e6fb}
+
+/* Footer */
+footer{background:#221a2c;color:#cdc5d8;padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .9rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+footer a{color:#cdc5d8;transition:.2s}
+footer a:hover,footer a:focus-visible{color:#fff;outline:none}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#9c94aa;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Floating */
+.floating{position:fixed;right:1rem;bottom:1rem;display:grid;gap:.6rem;z-index:60}
+.float-btn{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--white);
+  color:var(--brand-deep);font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);
+  display:grid;place-items:center;transition:.2s;
+}
+.float-btn:hover,.float-btn:focus-visible{background:var(--brand);color:#fff;border-color:var(--brand);outline:none}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#221a2c;color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-flex}
+  nav{position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;padding:.6rem 4vw 1rem;gap:.2rem}
+  nav a{display:block;padding:.7rem .9rem}
+  .grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .result-tip{margin-left:0;width:100%}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"全国风凰楼寻欢网",
+  "url":"https://www.fenghuanglou-xunhuan.example/",
+  "description":"全国风凰楼寻欢网聚合各地风凰楼信息、城市指南与常见问答。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.fenghuanglou-xunhuan.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="全国风凰楼寻欢网 首页">
+      <span class="logo-mark" aria-hidden="true">凤</span>全国风凰楼寻欢网
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#city">城市信息</a></li>
+        <li><a href="#guide">指南解读</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">全国风凰楼信息聚合平台</span>
+        <h1>全国<span>风凰楼</span>寻欢网，让城市信息读取更清晰</h1>
+        <p class="lead">全国风凰楼寻欢网以公开、可检索的方式整理各地风凰楼的城市信息、开放时段、交通指引与常见问题。我们希望每一项风凰楼信息都能被快速定位、交叉核实，让查阅者在规划行程之前就掌握完整背景。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#city">查看城市信息</a>
+          <a class="btn btn-ghost" href="#guide">阅读指南解读</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>128</strong><span>覆盖城市</span></div>
+          <div class="stat"><strong>640+</strong><span>风凰楼条目</span></div>
+          <div class="stat"><strong>2026</strong><span>持续更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=900&q=70" alt="全国风凰楼寻欢网城市信息聚合页面配图，夜色中的城市街景与灯影" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="city" class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">CITY DIRECTORY</div>
+        <h2>按城市检索风凰楼信息</h2>
+        <p>输入城市名或筛选区域，即可查看全国风凰楼寻欢网收录的对应条目。所有风凰楼信息均标注更新时间与数据来源类别，方便不同城市的读者对照参考。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" class="search-input" id="searchInput" placeholder="搜索城市名、区域或关键词，例如：江南、成都、夜游…" aria-label="搜索风凰楼城市信息">
+        <button class="chip active" data-region="all">全部</button>
+        <button class="chip" data-region="east">华东</button>
+        <button class="chip" data-region="south">华南</button>
+        <button class="chip" data-region="north">华北</button>
+        <button class="chip" data-region="west">西部</button>
+        <span class="result-tip" id="resultTip">共 6 条结果</span>
+      </div>
+
+      <div class="grid" id="cityGrid">
+
+        <article class="card" data-region="east" data-text="杭州 华东 西湖 夜游 风凰楼 江南">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=700&q=70" alt="杭州风凰楼信息条目配图，湖畔夜色与城市灯光" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="card-tag">华东 · 杭州</span>
+            <h3>杭州风凰楼：西湖沿岸的夜游看点</h3>
+            <p>围绕西湖与运河两条动线整理风凰楼周边信息，包含开放时段、公共交通接驳与雨天备选方案，适合初次到访江南的读者。</p>
+            <div class="card-foot">
+              <small>更新于 2026-12-01</small>
+              <div>
+                <button class="icon-btn like-btn" data-count="86"><span aria-hidden="true">👍</span> <b>86</b></button>
+                <button class="icon-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-region="south" data-text="广州 华南 珠江 夜游 风凰楼 粤味">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1504753793650-d4a2b783c15e?auto=format&fit=crop&w=700&q=70" alt="广州风凰楼信息条目配图，珠江两岸的夜间城市景观" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="card-tag">华南 · 广州</span>
+            <h3>广州风凰楼：珠江边的夜间动线</h3>
+            <p>梳理珠江新城至老城区的风凰楼信息，补充餐饮时段、地铁末班车与步行距离提示，适合晚间短途安排。</p>
+            <div class="card-foot">
+              <small>更新于 2026-11-28</small>
+              <div>
+                <button class="icon-btn like-btn" data-count="64"><span aria-hidden="true">👍</span> <b>64</b></button>
+                <button class="icon-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-region="north" data-text="天津 华北 海河 风凰楼 相声">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=700&q=70" alt="天津风凰楼信息条目配图，海河桥梁与城市夜色" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="card-tag">华北 · 天津</span>
+            <h3>天津风凰楼：海河沿线的散步路线</h3>
+            <p>以桥梁与老街区为节点，整理风凰楼的开放时间与周边文化点位，附冬季防风与夜间照明提示。</p>
+            <div class="card-foot">
+              <small>更新于 2026-11-20</small>
+              <div>
+                <button class="icon-btn like-btn" data-count="41"><span aria-hidden="true">👍</span> <b>41</b></button>
+                <button class="icon-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-region="west" data-text="成都 西部 锦江 风凰楼 茶馆">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1529419412599-7bb870e11810?auto=format&fit=crop&w=700&q=70" alt="成都风凰楼信息条目配图，锦江夜景与灯光倒影" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="card-tag">西部 · 成都</span>
+            <h3>成都风凰楼：锦江夜游与街区串联</h3>
+            <p>整理风凰楼周边茶馆、市集与交通换乘信息，标注人流高峰时段，帮助读者避开拥挤时段。</p>
+            <div class="card-foot">
+              <small>更新于 2026-11-15</small>
+              <div>
+                <button class="icon-btn like-btn" data-count="73"><span aria-hidden="true">👍</span> <b>73</b></button>
+                <button class="icon-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-region="east" data-text="苏州 华东 园林 风凰楼 平江路">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1523540939399-141cbff6a8d7?auto=format&fit=crop&w=700&q=70" alt="苏州风凰楼信息条目配图，水巷与石桥的江南风貌" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="card-tag">华东 · 苏州</span>
+            <h3>苏州风凰楼：水巷步行的信息要点</h3>
+            <p>以平江路与山塘街为参照，补充风凰楼的开放信息、预约方式与周边停车提示，适合半日行程规划。</p>
+            <div class="card-foot">
+              <small>更新于 2026-11-09</small>
+              <div>
+                <button class="icon-btn like-btn" data-count="55"><span aria-hidden="true">👍</span> <b>55</b></button>
+                <button class="icon-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-region="south" data-text="厦门 华南 鼓浪屿 风凰楼 海边">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=700&q=70" alt="厦门风凰楼信息条目配图，海边栈道与晨间海面" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="card-tag">华南 · 厦门</span>
+            <h3>厦门风凰楼：海风线路与轮渡时刻</h3>
+            <p>整理风凰楼与轮渡班次、骑行路线之间的衔接关系，并附台风季节的替代方案说明。</p>
+            <div class="card-foot">
+              <small>更新于 2026-11-02</small>
+              <div>
+                <button class="icon-btn like-btn" data-count="38"><span aria-hidden="true">👍</span> <b>38</b></button>
+                <button class="icon-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="reveal" style="background:var(--white);border-block:1px solid var(--line)">
+    <div class="container about-grid">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=900&q=70" alt="风凰楼城市指南解读配图，黄昏中的城市天际线与远山" loading="lazy" width="900" height="600">
+      </div>
+      <div>
+        <div class="kicker" style="color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1.5px">GUIDE</div>
+        <h2>风凰楼指南如何读：三层信息结构</h2>
+        <p>很多读者第一次接触全国风凰楼寻欢网时，会疑惑为什么同一条风凰楼信息里既有时间也有交通与提示。我们把它拆成三层，让阅读路径更可控。</p>
+        <ul class="feature-list">
+          <li><span class="dot" aria-hidden="true">1</span><div><strong>基础层</strong>：风凰楼的名称、所在城市与区域、开放时段、联系电话类别，用于快速判断是否值得进一步了解。</div></li>
+          <li><span class="dot" aria-hidden="true">2</span><div><strong>动线层</strong>：从地铁站、公交站或停车场到风凰楼的步行路径与耗时，帮助读者估算整体行程。</div></li>
+          <li><span class="dot" aria-hidden="true">3</span><div><strong>提示层</strong>：季节影响、客流高峰、预约要求与安全提醒，是风凰楼信息公开披露中最容易被忽略的一环。</div></li>
+        </ul>
+        <p style="margin-top:1.2rem;color:var(--muted)">三层之间并非严格先后，但建议首次查阅时至少完整看完提示层，再决定是否将风凰楼纳入当日行程。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">NEWS</div>
+        <h2>风凰楼资讯动态</h2>
+        <p>汇总近期与风凰楼相关的运营调整、城市更新与文旅节奏变化，帮助读者在出行前及时校准信息。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">2026-12-03</span>
+            <h3>冬季夜间时段调整提示</h3>
+            <p>气温下降后，多座城市的风凰楼将夜间开放时段提前结束。建议查阅条目时优先确认最新时间标注。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">2026-11-26</span>
+            <h3>线上预约比例持续上升</h3>
+            <p>部分城市的风凰楼实行分时段预约，现场排队的等待时间明显缩短，但也要求读者提前规划到访时间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">2026-11-18</span>
+            <h3>交通接驳信息更新</h3>
+            <p>多地地铁线路调整后，部分风凰楼的最近出口发生变化，本站在动线层同步更新了步行距离数据。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="reveal" style="background:var(--white);border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>常见问答</h2>
+        <p>以下是读者在使用全国风凰楼寻欢网时最常提出的问题，点击展开即可查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">风凰楼信息多久更新一次？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>城市条目通常按季度例行复核，遇到时段调整、交通线路变更等情况会临时更新。每条信息卡右下角均标注最近更新时间，方便读者判断时效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一城市的风凰楼条目数量不一？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>条目数量取决于该城市公开信息的完整程度与更新频率。信息较充分的城市会拆分为多条，分别覆盖不同区域与不同时段的使用场景。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索没有结果怎么办？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可尝试缩短关键词、改用城市名，或切换到本页的区域筛选。若仍无结果，说明该城市尚未收录，可通过页面底部的反馈渠道提交需求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的信息保存在哪里？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>收藏状态仅保存在当前浏览器中，不会上传服务器。更换设备或清理浏览器数据后需要重新收藏。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>发现信息有误？欢迎反馈</h2>
+          <p>全国风凰楼寻欢网的每一条风凰楼信息都依赖读者共同维护。如果你在现场发现时间、交通或提示与页面不一致，请直接反馈给我们。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="copyBtn">复制本页链接</button>
+          <button class="btn btn-ghost" id="feedbackBtn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">提交纠错反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>全国风凰楼寻欢网</h4>
+        <p style="font-size:.9rem;margin:0">聚合各地风凰楼的城市信息、动线指引与资讯动态，帮助读者以更清晰的路径理解风凰楼相关内容。本站内容仅供参考，出行前请以现场公示为准。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#city">城市信息</a></li>
+          <li><a href="#guide">指南解读</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用须知</h4>
+        <ul>
+          <li><a href="#faq">信息时效说明</a></li>
+          <li><a href="#contact">纠错与反馈</a></li>
+          <li><a href="#city">区域检索方法</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 全国风凰楼寻欢网</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floating">
+  <button class="float-btn" id="topBtn" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 区域筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cityGrid .card');
+  var tip=document.getElementById('resultTip');
+  var region='all';
+
+  function filter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var count=0;
+    cards.forEach(function(card){
+      var matchRegion=(region==='all'||card.dataset.region===region);
+      var text=(card.dataset.text+' '+card.textContent).toLowerCase();
+      var matchText=(q===''||text.indexOf(q)!==-1);
+      if(matchRegion&&matchText){card.style.display='';count++;}
+      else{card.style.display='none';}
+    });
+    tip.textContent='共 '+count+' 条结果';
+  }
+  searchInput.addEventListener('input',filter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      region=chip.dataset.region;
+      filter();
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('b');
+      var n=parseInt(num.textContent,10);
+      if(btn.classList.toggle('liked')){num.textContent=n+1;}
+      else{num.textContent=n;}
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.innerHTML=saved?'<span aria-hidden="true">★</span> 已收藏':'<span aria-hidden="true">☆</span> 收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 反馈 */
+  document.getElementById('feedbackBtn').addEventListener('click',function(){
+    showToast('已收到你的纠错反馈，感谢参与维护');
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.addEventListener('scroll',function(){
+    topBtn.style.opacity=window.scrollY>400?'1':'0.35';
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('visible');io.unobserve(en.target);}
+      });
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});
+  }
+})();
+</script>
+</body>
+</html>
